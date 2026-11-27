@@ -8,6 +8,20 @@ App em Python com interface gráfica (Tkinter) que mostra o clima atual e a prev
 - Temperatura, descrição do tempo, umidade e vento atuais
 - Previsão diária com mínima, máxima e probabilidade de chuva
 
+## Tela do aplicativo
+
+### São Paulo
+
+![Previsão do tempo em São Paulo](assets/sao-paulo.png)
+
+### Santiago
+
+![Previsão do tempo em Santiago](assets/santiago.png)
+
+### Miami
+
+![Previsão do tempo em Miami](assets/miami.png)
+
 ## Como rodar
 
 ```bash
